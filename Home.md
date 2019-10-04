@@ -2,7 +2,13 @@
 ![Header](https://proxy.spigotmc.org/03e6fd47ce48c84c76659ac5a4f2ee1a504a1360?url=https%3A%2F%2Ftrashcan--derpy00001.repl.co%2Fuploads%2FDMB.png)
 ***
 ## Links
-[Configuration](https://github.com/Derpy00001/MoreBosses/wiki/#configuration)
+[Configuration](https://github.com/Derpy00001/MoreBosses/wiki/#configuration) <br>
+[Addons](https://github.com/Derpy00001/MoreBosses/wiki/Home/#addons) <br>
+[Bosses](https://github.com/Derpy00001/MoreBosses/wiki/Home/#bosses-1) <br>
+[Special Mobs](https://github.com/Derpy00001/MoreBosses/wiki/Home/special-mobs-1) <br>
+[Enchants](https://github.com/Derpy00001/MoreBosses/wiki/Home/#enchants-1) <br>
+[Events](https://github.com/Derpy00001/MoreBosses/wiki/Home/#events) <br>
+[Items](https://github.com/Derpy00001/MoreBosses/wiki/Home/#items-1) <br>
 ***
 
 ## Configuration
