@@ -1,5 +1,5 @@
 # MoreBosses wiki
-![Header](https://proxy.spigotmc.org/03e6fd47ce48c84c76659ac5a4f2ee1a504a1360?url=https%3A%2F%2Ftrashcan--derpy00001.repl.co%2Fuploads%2FDMB.png)
+![Preview](https://cdn.discordapp.com/attachments/613563929213272064/614893591923523595/242025629028057089-javaw_ZQccQwFmGi.jpg)
 ***
 ## Links
 [Configuration](https://github.com/Derpy00001/MoreBosses/wiki/#configuration) <br>
