@@ -3,11 +3,11 @@
 ***
 ## Links
 [Configuration](https://github.com/Derpy00001/MoreBosses/wiki/#configuration) <br>
-[Bosses](https://github.com/Derpy00001/MoreBosses/wiki/Home/#bosses-1) <br>
-[Special Mobs](https://github.com/Derpy00001/MoreBosses/wiki/Home/special-mobs-1) <br>
-[Enchants](https://github.com/Derpy00001/MoreBosses/wiki/Home/#enchants-1) <br>
+[Bosses](https://github.com/Derpy00001/MoreBosses/wiki/Home/#bosses) <br>
+[Special Mobs](https://github.com/Derpy00001/MoreBosses/wiki/Home/special-mobs) <br>
+[Enchants](https://github.com/Derpy00001/MoreBosses/wiki/Home/#enchants) <br>
 [Events](https://github.com/Derpy00001/MoreBosses/wiki/Home/#events) <br>
-[Items](https://github.com/Derpy00001/MoreBosses/wiki/Home/#items-1) <br>
+[Items](https://github.com/Derpy00001/MoreBosses/wiki/Home/#items) <br>
 ***
 
 ## Configuration
