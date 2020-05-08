@@ -1,9 +1,9 @@
 # Custom Bosses
-[Tier 1](https://github.com/Derpy00001/MoreBosses/wiki/Bosses/_edit#tier-1)
-[Tier 2](https://github.com/Derpy00001/MoreBosses/wiki/Bosses/_edit#tier-2)
-[Tier 3](https://github.com/Derpy00001/MoreBosses/wiki/Bosses/_edit#tier-3)
-[Tier 4](https://github.com/Derpy00001/MoreBosses/wiki/Bosses/_edit#tier-4)
-[Tier 5](https://github.com/Derpy00001/MoreBosses/wiki/Bosses/_edit#tier-5)
+**[Tier 1](https://github.com/Derpy00001/MoreBosses/wiki/Bosses/_edit#tier-1) <br>**
+**[Tier 2](https://github.com/Derpy00001/MoreBosses/wiki/Bosses/_edit#tier-2) <br>**
+**[Tier 3](https://github.com/Derpy00001/MoreBosses/wiki/Bosses/_edit#tier-3) <br>**
+**[Tier 4](https://github.com/Derpy00001/MoreBosses/wiki/Bosses/_edit#tier-4) <br>**
+**[Tier 5](https://github.com/Derpy00001/MoreBosses/wiki/Bosses/_edit#tier-5)**
 ***
 
 ## Tier 1
