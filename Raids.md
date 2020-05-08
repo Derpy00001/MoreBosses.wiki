@@ -4,7 +4,7 @@ These raids must be completed within 30 minutes or all involved players will sud
 
 ***
 ## Ghast Raid
-![Ghast Raid](https://raw.githubusercontent.com/Derpy00001/MoreBosses/assets/ghastraid.png)
+![[Ghast Raid]](https://raw.githubusercontent.com/Derpy00001/MoreBosses/Recode-1.0.0/assets/ghastraid.png)
 ### Requirements
 **[Ghast Totem](https://github.com/Derpy00001/MoreBosses/wiki/Items#ghast-totem)** <br>
 _Consumable on an End Gateway_
@@ -27,7 +27,7 @@ _5% Chance to spawn_ <br>
 _Creates an aura with a radius of 10 that heals players and damages pigmen_
 
 ## Gladiator Pit
-![[Gladiator Pit]](https://raw.githubusercontent.com/Derpy00001/MoreBosses/assets/gladiator.png) <br>
+![[Gladiator Pit]](https://raw.githubusercontent.com/Derpy00001/MoreBosses/Recode-1.0.0/assets/gladiator.png) <br>
 _The Emperor of far lands has come to find the strongest warriors_ <br>
 ### Requirements
 **[Challenger Token](https://github.com/Derpy00001/MoreBosses/wiki/Items#challenger-token)** <br>
