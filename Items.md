@@ -1,4 +1,7 @@
 # Custom Items
+**[Spoil Books](https://github.com/Derpy00001/MoreBosses/wiki/Items#spoil-books)** <br>
+**[Materials/Interactables](https://github.com/Derpy00001/MoreBosses/wiki/Items#materialsinteractables)** <br>
+**[Armor](https://github.com/Derpy00001/MoreBosses/wiki/Items#armor)**
 ***
 ## Spoil Books
 
@@ -133,5 +136,3 @@ _Used to craft Tissue Armor_
 ### Tissue Set
 _When wearing the full set, the player gains 2 Hearts_ <br>
 _Each piece gives half of a heart_
-
-## Banners
