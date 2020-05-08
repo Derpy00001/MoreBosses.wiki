@@ -26,7 +26,7 @@ _5% Chance to spawn_ <br>
 _Creates an aura with a radius of 10 that heals players and damages pigmen_
 
 ## Gladiator Pit
-![[Gladiator Pit]](https://raw.githubusercontent.com/Derpy00001/MoreBosses/assets/gladiator.png)
+![[Gladiator Pit]](https://raw.githubusercontent.com/Derpy00001/MoreBosses/assets/gladiator.png) <br>
 _The Emperor of far lands has come to find the strongest warriors_ <br>
 ### Requirements
 **[Challenger Token](https://github.com/Derpy00001/MoreBosses/wiki/Items#challenger-token)** <br>
