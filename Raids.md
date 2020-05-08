@@ -4,6 +4,7 @@ These raids must be completed within 30 minutes or all involved players will sud
 
 ***
 ## Ghast Raid
+![Ghast Raid](https://raw.githubusercontent.com/Derpy00001/MoreBosses/assets/ghastraid.png)
 ### Requirements
 **[Ghast Totem](https://github.com/Derpy00001/MoreBosses/wiki/Items#ghast-totem)** <br>
 _Consumable on an End Gateway_
