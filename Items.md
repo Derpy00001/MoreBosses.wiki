@@ -4,7 +4,7 @@
 **[Armor](https://github.com/Derpy00001/MoreBosses/wiki/Items#armor)**
 ***
 ## Spoil Books
-![Spoil Book](https://raw.githubusercontent.com/Derpy00001/MoreBosses/assets/spoils.png)
+![Spoil Book](https://raw.githubusercontent.com/Derpy00001/MoreBosses/Recode-1.0.0/assets/spoils.png)
 ### Tier 1
 Iron Ingot  2-16 <br>
 Coal 2-33 <br>
