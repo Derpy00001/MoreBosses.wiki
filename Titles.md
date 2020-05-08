@@ -1,5 +1,5 @@
 # Boss Titles
-![Title Image](https://raw.githubusercontent.com/Derpy00001/MoreBosses/assets/title.png) <br>
+![[Title Image]](https://raw.githubusercontent.com/Derpy00001/MoreBosses/Recode-1.0.0/assets/title.png) <br>
 Each boss that spawns is given a random Title, <br>
 Each Title has its own bonuses, these will either make the boss stronger or weaker.
 ***
