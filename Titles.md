@@ -1,3 +1,4 @@
+# Boss Titles
 Each boss that spawns is given a random Title, <br>
 Each Title has its own bonuses, these will either make the boss stronger or weaker.
 ***
