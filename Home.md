@@ -1,5 +1,5 @@
 # Morebosses wiki
-![Preview](https://raw.githubusercontent.com/Derpy00001/MoreBosses/assets/old-nordic.jpg)
+![Preview](https://raw.githubusercontent.com/Derpy00001/MoreBosses/Recode-1.0.0/assets/old-nordic.jpg)
 ***
 ## Pages
 **[Bosses](https://github.com/Derpy00001/MoreBosses/wiki/Bosses#bosses) <br>**
